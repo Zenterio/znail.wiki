@@ -1,6 +1,6 @@
 To get started, you will need a Raspberry Pi running Linux. The recommended distribution is [Raspbian stretch lite](https://www.raspberrypi.org/downloads/raspbian/). Your Raspberry Pi needs to be equipped with two network cards. The recommend set-up is using the built-in network interface card in combination with a USB dongle.
 
-This guide assumes that your Raspberry Pi is set up as outlined above and that we are starting from a new operating system installation. All commands in this guide are inteded to be run as the root user.
+This guide assumes that your Raspberry Pi is set up as outlined above and that we are starting from a new operating system installation. All commands in this guide are intended to be run as the root user.
 
 # Dependencies
 
@@ -12,7 +12,7 @@ Lets start with the tools that we will need:
     apt install bridge-utils ebtables dnsmasq python3 python3-pip git
     pip3 install pipenv
 
-Next, lets configure the system to load the required kernel modules at boot:
+Next, let's configure the system to load the required kernel modules at boot:
 
     cat <<EOF >/etc/modules
     # /etc/modules: kernel modules to load at boot time.
@@ -24,7 +24,7 @@ Next, lets configure the system to load the required kernel modules at boot:
     br_netfilter
     EOF
 
-Lets configure the systems network settings:
+Let's configure the systems network settings:
 
     cat <<EOF >/etc/network/interfaces
     # interfaces(5) file used by ifup(8) and ifdown(8)
@@ -52,7 +52,7 @@ Lets configure the systems network settings:
             bridge_hw ETH0_MAC_ADDRESS_HERE
     EOF
 
-The above network configuration makes a few assumtions. eth0 is assumed to be connected to the network while eth1 is assumed to be connected to the system that you want to test. It is further assumed that the Raspberry Pi will be using DHCP to acquire its IP address.
+The above network configuration makes a few assumptions. eth0 is assumed to be connected to the network while eth1 is assumed to be connected to the system that you want to test. It is further assumed that the Raspberry Pi will be using DHCP to acquire its IP address.
 
 # Installing Znail
 
