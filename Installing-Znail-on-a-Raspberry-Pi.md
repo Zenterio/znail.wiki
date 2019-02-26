@@ -74,7 +74,7 @@ You should now be able to navigate a browser to the IP address of your Raspberry
 
 Having to manually start the Znail process is not ideal. 
 
-Lets create a service that starts it automatically:
+Let's create a service that starts it automatically:
 
     cat <<EOF >/etc/systemd/system/znail.service
     [Unit]
