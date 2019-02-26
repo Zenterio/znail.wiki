@@ -1,4 +1,4 @@
-To get started, you will need a Raspberry Pi running Linux. The recommended distribution is [Raspbian stretch lite](https://www.raspberrypi.org/downloads/raspbian/). Your Raspberry Pi needs to be equipped with two network cards. The recommend set-up is using the built-in network interface card in combination with a USB dongle.
+To get started, you will need a Raspberry Pi running Linux. The recommended distribution is [Raspbian stretch lite](https://www.raspberrypi.org/downloads/raspbian/). Your Raspberry Pi needs to be equipped with two network cards. The recommended set-up is using the built-in network interface card in combination with a USB dongle.
 
 This guide assumes that your Raspberry Pi is set up as outlined above and that we are starting from a new operating system installation. All commands in this guide are intended to be run as the root user.
 
@@ -6,7 +6,7 @@ This guide assumes that your Raspberry Pi is set up as outlined above and that w
 
 Znail requires that a couple of system tools are available, along with a Python interpreter and its dependencies.
 
-Lets start with the tools that we will need:
+Let's start with the tools that we will need:
 
     apt update
     apt install bridge-utils ebtables dnsmasq python3 python3-pip git
