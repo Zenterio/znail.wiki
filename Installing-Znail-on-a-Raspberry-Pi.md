@@ -79,7 +79,6 @@ Lets create a service that starts it automatically:
     cat <<EOF >/etc/systemd/system/znail.service
     [Unit]
     Description=Znail server.
-    After=znail-update.service
     
     [Service]
     WorkingDirectory=/opt/znail
